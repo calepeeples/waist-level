@@ -1,0 +1,232 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D00000000000000000000001 /* WaistLevelTuning.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000002 /* WaistLevelTuning.swift */; };
+		C00000000000000000000001 /* EnvironmentLighting.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* EnvironmentLighting.swift */; };
+		A00000000000000000000016 /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000017 /* Resources */; };
+		A00000000000000000000001 /* ImmersiveFinderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000002 /* ImmersiveFinderApp.swift */; };
+		A00000000000000000000012 /* FoldRegions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* FoldRegions.swift */; };
+		A00000000000000000000014 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* Camera.swift */; };
+		B00000000000000000000001 /* FinderScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* FinderScene.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D00000000000000000000002 /* WaistLevelTuning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaistLevelTuning.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* EnvironmentLighting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentLighting.swift; sourceTree = "<group>"; };
+		A00000000000000000000017 /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; path = ../FinderAssets; sourceTree = "<group>"; };
+		A00000000000000000000002 /* ImmersiveFinderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImmersiveFinderApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* FoldRegions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldRegions.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		A00000000000000000000003 /* ImmersiveFinder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImmersiveFinder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000002 /* FinderScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderScene.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000005 /* ImmersiveFinder */,
+				A00000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000005 /* ImmersiveFinder */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* ImmersiveFinderApp.swift */,
+				C00000000000000000000002 /* EnvironmentLighting.swift */,
+				D00000000000000000000002 /* WaistLevelTuning.swift */,
+				A00000000000000000000013 /* FoldRegions.swift */,
+				A00000000000000000000015 /* Camera.swift */,
+				B00000000000000000000002 /* FinderScene.swift */,
+				A00000000000000000000017 /* Resources */,
+			);
+			path = ImmersiveFinder;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000003 /* ImmersiveFinder.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0000000000000000000000A /* ImmersiveFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0000000000000000000000E /* Build configuration list for PBXNativeTarget "ImmersiveFinder" */;
+			buildPhases = (
+				A00000000000000000000007 /* Sources */,
+				A00000000000000000000008 /* Frameworks */,
+				A00000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ImmersiveFinder;
+			productName = ImmersiveFinder;
+			productReference = A00000000000000000000003 /* ImmersiveFinder.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0000000000000000000000B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = A0000000000000000000000D /* Build configuration list for PBXProject "ImmersiveFinder" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000004;
+			productRefGroup = A00000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0000000000000000000000A /* ImmersiveFinder */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000016 /* Resources in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* ImmersiveFinderApp.swift in Sources */,
+				C00000000000000000000001 /* EnvironmentLighting.swift in Sources */,
+				D00000000000000000000001 /* WaistLevelTuning.swift in Sources */,
+				A00000000000000000000012 /* FoldRegions.swift in Sources */,
+				A00000000000000000000014 /* Camera.swift in Sources */,
+				B00000000000000000000001 /* FinderScene.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A0000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A0000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = P98N6RTP8K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The finder uses your rear camera to compose photographs.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save photographs you take to your photo library.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = UIInterfaceOrientationPortrait;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WaistLevelImmersiveFinder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = P98N6RTP8K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The finder uses your rear camera to compose photographs.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save photographs you take to your photo library.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = UIInterfaceOrientationPortrait;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WaistLevelImmersiveFinder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0000000000000000000000D /* Build configuration list for PBXProject "ImmersiveFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0000000000000000000000C /* Debug */,
+				A0000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0000000000000000000000E /* Build configuration list for PBXNativeTarget "ImmersiveFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000010 /* Debug */,
+				A00000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A0000000000000000000000B /* Project object */;
+}

@@ -1,0 +1,11 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+.env
+.env.*
+Baking/run_*/
+Resources/Finder.usdz
