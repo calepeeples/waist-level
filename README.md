@@ -2,6 +2,8 @@
 
 An experimental iPhone Duo camera inspired by vintage waist-level viewfinders. This project explores the foldable form rather than presenting a finished camera product.
 
+![Waist Level viewfinder on a folded iPhone Duo](Documentation/waist-level-duo.png)
+
 ## What we explored
 
 - Designed and refined a 3D camera body, hood, shutter, materials, and lighting in Blender.
